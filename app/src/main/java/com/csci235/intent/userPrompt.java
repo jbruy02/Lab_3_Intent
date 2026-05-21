@@ -24,14 +24,15 @@ public class userPrompt extends Fragment {
     @Override
     public void onViewCreated(View view, @Nullable Bundle savedInstanceState) {
         Button button = getView().findViewById(R.id.button);
-        final String userInput = getString(R.string.USER_INPUT);;
 
         button.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
+                android.widget.EditText editText = getView().findViewById(R.id.USER_INPUT);
+                String userInput = editText.getText().toString();
+
                 Intent intent = new Intent(getActivity(), Activity2.class);
                 intent.putExtra("USER_INPUT", userInput);
-
                 startActivity(intent);
             }
         });
