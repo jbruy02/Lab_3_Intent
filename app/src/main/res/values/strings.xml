@@ -1,6 +1,4 @@
 <resources>
-    <string name="app_name">Intent</string>
-
-    <!-- TODO: Remove or change this placeholder text -->
+    <string name="app_name">Author Blurb Books</string>
     <string name="hello_blank_fragment">Hello blank fragment</string>
 </resources>
